@@ -1,4 +1,4 @@
-# 🛡️ SENTINEL — ML-Powered URL Threat Intelligence
+# 🛡️ TruScan — ML-Powered URL Threat Intelligence
 
 Real-time phishing & malicious URL detection using a trained **Random Forest** classifier with 39 URL features.
 
